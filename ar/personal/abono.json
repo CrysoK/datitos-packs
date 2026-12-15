@@ -1,55 +1,67 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-06T00:08:11.970Z",
+  "updated_at": "2026-12-15T19:29:24.884Z",
   "currency": "ARS",
   "packs": [
     {
-      "mb": 5120,
-      "days": 7,
-      "price": 6930,
-      "comment": "Pack de internet"
+      "mb": 2048,
+      "days": 1,
+      "price": 1935,
+      "comment": "Pack de internet (1 GB + 1 GB de regalo)"
     },
     {
       "mb": 3072,
       "days": 3,
       "price": 3420,
-      "comment": "Pack de internet"
+      "comment": "Pack de internet (2 GB + 1 GB de regalo)"
     },
     {
-      "mb": 2048,
-      "days": 1,
-      "price": 1935,
-      "comment": "Pack de internet"
+      "mb": 5120,
+      "days": 7,
+      "price": 6930,
+      "comment": "Pack de internet (4 GB + 1 GB de regalo)"
     },
     {
-      "mb": 12288,
+      "mb": 11264,
       "days": 30,
       "price": 11700,
-      "comment": "Pack de internet"
+      "comment": "Pack de internet (10 GB + 1 GB de regalo)"
     },
     {
       "mb": 10240,
-      "days": 15,
-      "price": 6000,
-      "comment": "WiFi Pass"
-    },
-    {
-      "mb": 10240,
-      "days": 3,
-      "price": 4500,
-      "comment": "WiFi Pass"
+      "days": 1,
+      "price": 1000,
+      "comment": "Pack nocturno 00:00-06:00 (6 horas)"
     },
     {
       "mb": 3072,
       "days": 1,
       "price": 3000,
-      "comment": "WiFi Pass"
+      "comment": "WiFi Pass (solo compartir internet)"
+    },
+    {
+      "mb": 10240,
+      "days": 3,
+      "price": 4500,
+      "comment": "WiFi Pass (solo compartir internet)"
+    },
+    {
+      "mb": 10240,
+      "days": 15,
+      "price": 6000,
+      "comment": "WiFi Pass (solo compartir internet)"
     },
     {
       "mb": 30720,
       "days": 30,
       "price": 15000,
-      "comment": "WiFi Pass"
+      "comment": "WiFi Pass (solo compartir internet)"
+    },
+    {
+      "mb": 10240,
+      "days": 30,
+      "price": 5500,
+      "comment": "Video Pass (solo Flow y YouTube)"
     }
   ]
 }
