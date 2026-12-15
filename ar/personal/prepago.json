@@ -1,49 +1,79 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-14T02:16:42.611Z",
+  "updated_at": "2026-12-15T19:17:43.228Z",
   "currency": "ARS",
   "packs": [
     {
-      "mb": 5120,
-      "days": 7,
-      "price": 7700,
-      "comment": "Pack de internet"
+      "mb": 50,
+      "days": 1,
+      "price": 605,
+      "comment": "Internet por día (sin pack)"
     },
     {
-      "mb": 3072,
-      "days": 7,
-      "price": 6350,
-      "comment": "Pack de internet"
+      "mb": 200,
+      "days": 1,
+      "price": 980,
+      "comment": "Internet por día PLUS (SMS PLUS al 152)"
     },
     {
-      "mb": 5120,
-      "days": 3,
-      "price": 4850,
-      "comment": "Pack de internet"
-    },
-    {
-      "mb": 3072,
-      "days": 3,
-      "price": 3800,
-      "comment": "Pack de internet"
+      "mb": 10240,
+      "days": 1,
+      "price": 1100,
+      "comment": "Pack nocturno 00:00-06:00 (6 horas)"
     },
     {
       "mb": 2048,
       "days": 1,
-      "price": 2150,
-      "comment": "Pack de internet"
+      "price": 2325,
+      "comment": "Pack de internet (1 GB + 1 GB de regalo)"
     },
     {
-      "mb": 10240,
-      "days": 30,
-      "price": 13000,
-      "comment": "Pack mensual"
+      "mb": 2048,
+      "days": 3,
+      "price": 3500,
+      "comment": "Pack de internet (1 GB + 1 GB de regalo)"
+    },
+    {
+      "mb": 3072,
+      "days": 3,
+      "price": 4300,
+      "comment": "Pack de internet (2 GB + 1 GB de regalo)"
+    },
+    {
+      "mb": 5120,
+      "days": 3,
+      "price": 5500,
+      "comment": "Pack de internet (4 GB + 1 GB de regalo)"
+    },
+    {
+      "mb": 3072,
+      "days": 7,
+      "price": 7100,
+      "comment": "Pack de internet (2 GB + 1 GB de regalo)"
+    },
+    {
+      "mb": 5120,
+      "days": 7,
+      "price": 8500,
+      "comment": "Pack de internet (4 GB + 1 GB de regalo)"
+    },
+    {
+      "mb": 5120,
+      "days": 7,
+      "price": 7650,
+      "comment": "Pack semanal automático"
     },
     {
       "mb": 5120,
       "days": 30,
       "price": 10000,
-      "comment": "Pack mensual"
+      "comment": "Pack mensual automático"
+    },
+    {
+      "mb": 10240,
+      "days": 30,
+      "price": 13000,
+      "comment": "Pack mensual automático"
     }
   ]
 }
